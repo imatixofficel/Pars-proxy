@@ -1,0 +1,10 @@
+{
+  "name": "pars-proxy",
+  "version": "5.3.0",
+  "description": "Pars Proxy - VLESS/Trojan panel and subscription server for Node.js hosting (Katabump ready)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/imatixofficel"
+}
